@@ -24,6 +24,8 @@
 - **[Orrery](https://github.com/fahim6285/orrery)**: interactive 3D Solar System, stars and galaxy viewer. [Live demo](https://fahim6285.github.io/orrery/)
 - **[Earth Atlas](https://github.com/fahim6285/earth-atlas)**: interactive 3D Earth globe with borders, rivers, railways, airports and live day and night. [Live demo](https://fahim6285.github.io/earth-atlas/)
 - **[PridhviDeck](https://github.com/fahim6285/pridhvideck)**: interactive 3D Earth globe from space to street level, with satellite imagery, roads, rivers and cities. [Live demo](https://fahim6285.github.io/pridhvideck/)
+- **[Plot Layout Studio](https://github.com/fahim6285/plot-layout-studio)**: plan plots and multi-floor buildings with rooms, setbacks, Vastu, structure and estimate. [Live demo](https://fahim6285.github.io/plot-layout-studio/)
+- **[Rail Sentinel](https://github.com/fahim6285/rail-sentinel)**: railway track safety simulator, Rail Guard and circuit studio. [Live demo](https://fahim6285.github.io/rail-sentinel/)
 - **[GitHub Made Simple](https://github.com/fahim6285/github-made-simple)**: a free beginner-to-moderate guide to Git and GitHub. [Read online](https://fahim6285.github.io/github-made-simple/)
 
 ## Notes
