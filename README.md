@@ -26,6 +26,7 @@
 - **[PridhviDeck](https://github.com/fahim6285/pridhvideck)**: interactive 3D Earth globe from space to street level, with satellite imagery, roads, rivers and cities. [Live demo](https://fahim6285.github.io/pridhvideck/)
 - **[Plot Layout Studio](https://github.com/fahim6285/plot-layout-studio)**: plan plots and multi-floor buildings with rooms, setbacks, Vastu, structure and estimate. [Live demo](https://fahim6285.github.io/plot-layout-studio/)
 - **[Rail Sentinel](https://github.com/fahim6285/rail-sentinel)**: railway track safety simulator, Rail Guard and circuit studio. [Live demo](https://fahim6285.github.io/rail-sentinel/)
+- **[Virtual Circuits Lab](https://github.com/fahim6285/virtual-circuits-lab)**: electronics laboratory with 62 guided activities and a free bench. [Live demo](https://fahim6285.github.io/virtual-circuits-lab/)
 - **[GitHub Made Simple](https://github.com/fahim6285/github-made-simple)**: a free beginner-to-moderate guide to Git and GitHub. [Read online](https://fahim6285.github.io/github-made-simple/)
 
 ## Notes
