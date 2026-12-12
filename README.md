@@ -28,6 +28,7 @@
 - **[Rail Sentinel](https://github.com/fahim6285/rail-sentinel)**: railway track safety simulator, Rail Guard and circuit studio. [Live demo](https://fahim6285.github.io/rail-sentinel/)
 - **[Virtual Circuits Lab](https://github.com/fahim6285/virtual-circuits-lab)**: electronics laboratory with 62 guided activities and a free bench. [Live demo](https://fahim6285.github.io/virtual-circuits-lab/)
 - **[Pixelyze](https://github.com/fahim6285/pixelyze)**: image analytics workbench with preprocessing, postprocessing, plots and Python export. [Live demo](https://fahim6285.github.io/pixelyze/)
+- **[SimFoLab](https://github.com/fahim6285/simfolab)**: numerical computing studio in the browser with matrices, plots, ODEs, signals and control. [Live demo](https://fahim6285.github.io/simfolab/)
 - **[GitHub Made Simple](https://github.com/fahim6285/github-made-simple)**: a free beginner-to-moderate guide to Git and GitHub. [Read online](https://fahim6285.github.io/github-made-simple/)
 
 ## Notes
