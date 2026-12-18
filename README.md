@@ -30,6 +30,7 @@
 - **[Pixelyze](https://github.com/fahim6285/pixelyze)**: image analytics workbench with preprocessing, postprocessing, plots and Python export. [Live demo](https://fahim6285.github.io/pixelyze/)
 - **[SimFoLab](https://github.com/fahim6285/simfolab)**: numerical computing studio in the browser with matrices, plots, ODEs, signals and control. [Live demo](https://fahim6285.github.io/simfolab/)
 - **[G+2 RC Frame Viewer](https://github.com/fahim6285/g2-rc-frame-viewer)**: 3D reinforced concrete frame with loads, design checks and reinforcement details. [Live demo](https://fahim6285.github.io/g2-rc-frame-viewer/)
+- **[SiFloStudio](https://github.com/fahim6285/siflostudio)**: VLSI physical design research workbench with synthesis, timing, floorplanning, placement and routing. [Live demo](https://fahim6285.github.io/siflostudio/)
 - **[GitHub Made Simple](https://github.com/fahim6285/github-made-simple)**: a free beginner-to-moderate guide to Git and GitHub. [Read online](https://fahim6285.github.io/github-made-simple/)
 
 ## Notes
